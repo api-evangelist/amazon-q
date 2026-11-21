@@ -1,3 +1,4 @@
+aid: amazon-q
 name: Amazon Q
 description: Amazon Q is a generative AI-powered assistant that helps with various tasks including answering questions, generating content, and
   taking actions based on your enterprise data and systems. It is available in multiple product variants including Amazon Q Business for enterprise
@@ -31,7 +32,7 @@ accessModel:
   - plans
   - authentication
   - security
-  generated: '2026-11-13'
+  generated: '2026-11-20'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amazon-q.png
 url: https://raw.githubusercontent.com/api-evangelist/amazon-q/refs/heads/main/apis.yml
